@@ -1,13 +1,6 @@
 <x-layout>
 	<x-slot:title>
-		{{ $title }} - site.com
+		{{ $name }} - site.com
 	</x-slot>
-	
-	{{ $text }}
+	{{ $surname }}
 </x-layout>
-
-
-
-
-
-

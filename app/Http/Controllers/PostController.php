@@ -4,11 +4,11 @@
 
 	class PostController extends Controller
 	{
-		public function show()
+		public function show($name, $surname)
 		{
 			return view('post.show', [
-				'title' => 'page title',
-				'text'  => 'page content',
+				'name' => '$name',
+				'surname'  => '$surname',
 			]);
 		}
 	}
