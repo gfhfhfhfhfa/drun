@@ -4,14 +4,18 @@
 
 	class PostController extends Controller
 	{
-		public function show($name, $surname)
+		public function show()
 		{
-			return view('post.show', [
-				'name' => '$name',
-				'surname'  => '$surname',
-			]);
+			return view('post.show',[
+				'arr'=>[1, 2, 3, 4, 5]
+				]);
 		}
 	}
+
+
+
+
+
 
 
 

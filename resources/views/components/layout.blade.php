@@ -1,7 +1,9 @@
-<x-layout>
-	<x-slot:title>
-		{{ $title }} - site.com
-	</x-slot>
-	
-	{{ $text }}
-</x-layout>
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>{{ $title }}</title>
+	</head>
+	<body>
+		{{ $slot }}
+	</body>
+</html>
