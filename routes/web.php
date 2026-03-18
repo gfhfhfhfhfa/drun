@@ -21,4 +21,6 @@ Route::get('/users/{name}', [UserController::class, 'show']);
 
 Route::get('/users/{surname}/{name}', [UserController::class, 'sur']);
 
-Route::get('/posts/{name}/{surname}', [PostController::class, 'show']);
+Route::get('/post', [PostController::class, 'show']);
+
+

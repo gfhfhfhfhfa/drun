@@ -1,6 +1,7 @@
 <x-layout>
-	<x-slot:title>
-		{{ $name }} - site.com
-	</x-slot>
-	{{ $surname }}
+	@if (!$city)
+	Москва
+	@else
+	{{ $city }}
+	@endif
 </x-layout>
