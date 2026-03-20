@@ -21,4 +21,10 @@ Route::get('/users/{name}', [UserController::class, 'show']);
 
 Route::get('/users/{surname}/{name}', [UserController::class, 'sur']);
 
+<<<<<<< HEAD
 Route::get('/show', [PostController::class, 'show']);
+=======
+Route::get('/post', [PostController::class, 'show']);
+
+
+>>>>>>> lab-5

@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 @foreach($arr as $elem)
 	{{$elem}}
 @endforeach
@@ -13,3 +14,12 @@
 </ul>
 
 
+=======
+<x-layout>
+	@if (!$city)
+	Москва
+	@else
+	{{ $city }}
+	@endif
+</x-layout>
+>>>>>>> lab-5

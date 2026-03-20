@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 <!DOCTYPE html>
 <html>
 	<head>
@@ -7,3 +8,9 @@
 		{{ $slot }}
 	</body>
 </html>
+=======
+<x-layout>
+	
+	{{ $text }}
+</x-layout>
+>>>>>>> lab-5
