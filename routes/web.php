@@ -21,6 +21,10 @@ Route::get('/users/{name}', [UserController::class, 'show']);
 
 Route::get('/users/{surname}/{name}', [UserController::class, 'sur']);
 
-Route::get('/post', [PostController::class, 'show']);
+Route::get('/posts1', [PostController::class, 'show']);
 
+Route::get('/post', [PostController::class, 'year']);
 
+Route::get('/post/{year?}/{month?}/{day?}', [PostController::class, 'year']);
+
+Route::get('/zad12', [PostController::class, 'zad12']);
