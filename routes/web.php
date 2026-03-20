@@ -22,9 +22,20 @@ Route::get('/users/{name}', [UserController::class, 'show']);
 Route::get('/users/{surname}/{name}', [UserController::class, 'sur']);
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 Route::get('/show', [PostController::class, 'show']);
 =======
 Route::get('/post', [PostController::class, 'show']);
+=======
+Route::get('/posts1', [PostController::class, 'show']);
+>>>>>>> lab-5
 
+Route::get('/post', [PostController::class, 'year']);
 
+<<<<<<< HEAD
+>>>>>>> lab-5
+=======
+Route::get('/post/{year?}/{month?}/{day?}', [PostController::class, 'year']);
+
+Route::get('/zad12', [PostController::class, 'zad12']);
 >>>>>>> lab-5

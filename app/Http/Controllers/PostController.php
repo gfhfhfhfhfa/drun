@@ -33,7 +33,20 @@ class PostController extends Controller
 			
 	 }	
 
-		
+	 public function year($year = null, $month = null, $day = null)
+    {
+        return view('post.show', compact('year', 'month', 'day'));
+    }
+
+	public function zad12()
+    {
+
+        $str = '<b>text</b>';
+        return view('post.show', [
+		'str'=>$str
+		]);
+        
+    }
 
 }
 
