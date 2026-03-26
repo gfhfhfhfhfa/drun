@@ -15,8 +15,6 @@ return new class extends Migration
             $table->string('name1');
             $table->string('name2');
             $table->string('name3');
-            $table->string('name4');
-            $table->string('name5');
         });
     }
 
