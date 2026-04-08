@@ -2,7 +2,6 @@
 
 use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\PostController;
-use App\Http\Controllers\UserController;
 /*
 |--------------------------------------------------------------------------
 | Web Routes
@@ -15,10 +14,7 @@ use App\Http\Controllers\UserController;
 */
 
 
-Route::get('/posts/{id}', [PostController::class, 'show']);
+Route::get('/', [UserController::class, 'show']);
 
-Route::get('/users/{name}', [UserController::class, 'show']);
-
-Route::get('/users/{surname}/{name}', [UserController::class, 'sur']);
 
 

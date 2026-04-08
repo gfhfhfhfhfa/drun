@@ -16,7 +16,7 @@ return new class extends Migration
         $table->string('name2')->comment('как дела?');
         $table->string('name3')->comment('что делаешь?');
         $table->string('salaray')->comment('зарплата')->default(0);
-        $table->string('age')->comment('возраст')->nullable()->unsigned();
+        $table->integer('age')->comment('возраст')->nullable()->unsigned();
 	});
 
     }
